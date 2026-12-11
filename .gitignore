@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Data
+data/
+*.h5ad
+*.mtx
+*.mtx.gz
+*.csv.gz
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Project instructions
+# GEMINI.md is intentionally tracked by Git
+
+# Reference papers
+scSSL-Bench*.pdf
