@@ -23,7 +23,7 @@ checkpoints/
 .DS_Store
 
 # Project instructions
-# GEMINI.md is intentionally tracked by Git
+GEMINI.md
 
 # Reference papers
 scSSL-Bench*.pdf
