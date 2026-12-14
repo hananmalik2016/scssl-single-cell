@@ -1,0 +1,70 @@
+{
+  "config": {
+    "dataset": "data/pbmc_processed.h5ad",
+    "n_cells": 30449,
+    "n_batches": 8,
+    "n_cell_types": 9,
+    "k_lisi": 90,
+    "perplexity": 30.0,
+    "lisi_metric": "euclidean",
+    "lisi_scaled_range": "[0, 1] (higher is better for both iLISI and cLISI)",
+    "graph_connectivity_neighbors": 15,
+    "random_state": 42
+  },
+  "metrics": {
+    "PCA": {
+      "iLISI": 0.0035124689380703978,
+      "cLISI": 0.9944750733895253,
+      "Graph Connectivity": 0.9784883438201964,
+      "raw_median_iLISI": 1.0245872825664928,
+      "raw_median_cLISI": 1.0441994128837975,
+      "graph_connectivity_per_cell_type": {
+        "B cell": 0.9959522363893949,
+        "CD14+ monocyte": 0.9958105646630236,
+        "CD16+ monocyte": 0.9631043256997456,
+        "CD4+ T cell": 0.9946421211704904,
+        "Cytotoxic T cell": 0.9931290831268303,
+        "Dendritic cell": 0.9861431870669746,
+        "Megakaryocyte": 0.9781931464174455,
+        "Natural killer cell": 0.9603960396039604,
+        "Plasmacytoid dendritic cell": 0.9390243902439024
+      }
+    },
+    "SimCLR": {
+      "iLISI": 3.172065784643304e-17,
+      "cLISI": 0.9997142209339557,
+      "Graph Connectivity": 0.8029416032887501,
+      "raw_median_iLISI": 1.0000000000000002,
+      "raw_median_cLISI": 1.0022862325283546,
+      "graph_connectivity_per_cell_type": {
+        "B cell": 0.9967617891115159,
+        "CD14+ monocyte": 0.9961748633879781,
+        "CD16+ monocyte": 0.7379134860050891,
+        "CD4+ T cell": 0.9837889820030223,
+        "Cytotoxic T cell": 0.9913268754223924,
+        "Dendritic cell": 0.46882217090069284,
+        "Megakaryocyte": 0.9948078920041536,
+        "Natural killer cell": 0.6422442244224422,
+        "Plasmacytoid dendritic cell": 0.4146341463414634
+      }
+    },
+    "VICReg": {
+      "iLISI": 3.172065784643304e-17,
+      "cLISI": 0.9969128128249363,
+      "Graph Connectivity": 0.8467314124600758,
+      "raw_median_iLISI": 1.0000000000000002,
+      "raw_median_cLISI": 1.0246974974005103,
+      "graph_connectivity_per_cell_type": {
+        "B cell": 0.9789516292248532,
+        "CD14+ monocyte": 0.9956284153005465,
+        "CD16+ monocyte": 0.7073791348600509,
+        "CD4+ T cell": 0.9803544442917983,
+        "Cytotoxic T cell": 0.9709394007659383,
+        "Dendritic cell": 0.42725173210161665,
+        "Megakaryocyte": 0.9948078920041536,
+        "Natural killer cell": 0.6323432343234323,
+        "Plasmacytoid dendritic cell": 0.9329268292682927
+      }
+    }
+  }
+}
