@@ -1,0 +1,40 @@
+{
+  "config": {
+    "dataset": "data/pbmc_processed.h5ad",
+    "n_cells": 30449,
+    "embedding_dim": 64,
+    "knn_n_neighbors": 11,
+    "test_size": 0.2,
+    "train_cells": 24359,
+    "test_cells": 6090,
+    "standard_scaler_fit_on_train_only": true,
+    "silhouette_sample_size": 5000,
+    "silhouette_metric": "euclidean",
+    "umap_n_neighbors": 15,
+    "random_state": 42,
+    "limitation": "SSL models (SimCLR, VICReg) were trained without labels on all cells; the held-out KNN split evaluates label separability of learned representations, not inductive generalization to unseen cells."
+  },
+  "metrics": {
+    "PCA": {
+      "Accuracy": 0.8264367816091954,
+      "Macro F1": 0.8241181507742067,
+      "Weighted F1": 0.8278410174203901,
+      "Cell-type silhouette": 0.06000737473368645,
+      "Batch silhouette": 0.0343642458319664
+    },
+    "SimCLR": {
+      "Accuracy": 0.9354679802955665,
+      "Macro F1": 0.9237957178627545,
+      "Weighted F1": 0.9352572457668369,
+      "Cell-type silhouette": 0.11326063424348831,
+      "Batch silhouette": 0.08063243329524994
+    },
+    "VICReg": {
+      "Accuracy": 0.9080459770114943,
+      "Macro F1": 0.8531170624041552,
+      "Weighted F1": 0.9055645945520918,
+      "Cell-type silhouette": 0.05321677774190903,
+      "Batch silhouette": 0.026588287204504013
+    }
+  }
+}
