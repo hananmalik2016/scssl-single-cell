@@ -1,0 +1,12 @@
+Metric,PCA,SimCLR,VICReg
+In-Dist Accuracy,0.8264,0.9355,0.9080
+In-Dist Macro F1,0.8241,0.9238,0.8531
+In-Dist Weighted F1,0.8278,0.9353,0.9056
+Cross-Batch Accuracy,0.7768 +- 0.1392,0.8496 +- 0.0801,0.7691 +- 0.1846
+Cross-Batch Macro F1,0.7293 +- 0.1425,0.7786 +- 0.1356,0.6154 +- 0.2123
+Cross-Batch Weighted F1,0.7743 +- 0.1308,0.8437 +- 0.0896,0.7320 +- 0.2297
+Cell-Type Silhouette,0.0600,0.1133,0.0532
+Batch Silhouette,0.0344,0.0806,0.0266
+iLISI (scaled),0.0035,0.0000,0.0000
+cLISI (scaled),0.9945,0.9997,0.9969
+Graph Connectivity,0.9785,0.8029,0.8467
