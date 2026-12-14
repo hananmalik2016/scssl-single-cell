@@ -1,0 +1,266 @@
+{
+  "config": {
+    "dataset": "data/pbmc_processed.h5ad",
+    "n_cells": 30449,
+    "n_batches": 8,
+    "knn_n_neighbors": 11,
+    "standard_scaler_fit_on_reference_only": true,
+    "zero_division": 0,
+    "std_ddof": 1,
+    "limitation": "PCA, SimCLR, and VICReg were fit/trained unsupervised on all 30,449 cells including the held-out query batch. Therefore, leave-one-batch-out KNN evaluates cross-batch label transfer in the learned representation space rather than inductive generalization to an unseen batch excluded from representation learning."
+  },
+  "per_batch": [
+    {
+      "batch": "10x Chromium (v2)",
+      "total_query_cells": 3362,
+      "evaluable_query_cells": 3362,
+      "excluded_query_cells": 0,
+      "n_query_cell_types": 9,
+      "n_ref_cell_types": 9,
+      "missing_in_ref_cell_types": [],
+      "metrics": {
+        "PCA": {
+          "Accuracy": 0.8771564544913741,
+          "Macro F1": 0.8826634497048933,
+          "Weighted F1": 0.8691916859626329
+        },
+        "SimCLR": {
+          "Accuracy": 0.9083878643664486,
+          "Macro F1": 0.9072951264375807,
+          "Weighted F1": 0.9052079187161963
+        },
+        "VICReg": {
+          "Accuracy": 0.6992861392028554,
+          "Macro F1": 0.6634409335430733,
+          "Weighted F1": 0.669170009067072
+        }
+      }
+    },
+    {
+      "batch": "10x Chromium (v2) A",
+      "total_query_cells": 3222,
+      "evaluable_query_cells": 3222,
+      "excluded_query_cells": 0,
+      "n_query_cell_types": 9,
+      "n_ref_cell_types": 9,
+      "missing_in_ref_cell_types": [],
+      "metrics": {
+        "PCA": {
+          "Accuracy": 0.8606455617628802,
+          "Macro F1": 0.8706520458845769,
+          "Weighted F1": 0.8627496494335584
+        },
+        "SimCLR": {
+          "Accuracy": 0.9211669770328988,
+          "Macro F1": 0.9246107976858929,
+          "Weighted F1": 0.921894357626283
+        },
+        "VICReg": {
+          "Accuracy": 0.8864059590316573,
+          "Macro F1": 0.8579981032259876,
+          "Weighted F1": 0.8832182534665204
+        }
+      }
+    },
+    {
+      "batch": "10x Chromium (v2) B",
+      "total_query_cells": 3222,
+      "evaluable_query_cells": 3222,
+      "excluded_query_cells": 0,
+      "n_query_cell_types": 9,
+      "n_ref_cell_types": 9,
+      "missing_in_ref_cell_types": [],
+      "metrics": {
+        "PCA": {
+          "Accuracy": 0.8441961514587213,
+          "Macro F1": 0.8465942816888872,
+          "Weighted F1": 0.8326872590312848
+        },
+        "SimCLR": {
+          "Accuracy": 0.9118559900682806,
+          "Macro F1": 0.9466196655829882,
+          "Weighted F1": 0.9120051494565518
+        },
+        "VICReg": {
+          "Accuracy": 0.8836126629422719,
+          "Macro F1": 0.883701717117033,
+          "Weighted F1": 0.8791793238305373
+        }
+      }
+    },
+    {
+      "batch": "10x Chromium (v3)",
+      "total_query_cells": 3222,
+      "evaluable_query_cells": 3222,
+      "excluded_query_cells": 0,
+      "n_query_cell_types": 8,
+      "n_ref_cell_types": 9,
+      "missing_in_ref_cell_types": [],
+      "metrics": {
+        "PCA": {
+          "Accuracy": 0.9003724394785847,
+          "Macro F1": 0.7735562324968861,
+          "Weighted F1": 0.899094984782407
+        },
+        "SimCLR": {
+          "Accuracy": 0.9357541899441341,
+          "Macro F1": 0.8050479382596111,
+          "Weighted F1": 0.9379552051329525
+        },
+        "VICReg": {
+          "Accuracy": 0.8972687771570453,
+          "Macro F1": 0.7155131357296406,
+          "Weighted F1": 0.8727222528653894
+        }
+      }
+    },
+    {
+      "batch": "CEL-Seq2",
+      "total_query_cells": 526,
+      "evaluable_query_cells": 526,
+      "excluded_query_cells": 0,
+      "n_query_cell_types": 7,
+      "n_ref_cell_types": 9,
+      "missing_in_ref_cell_types": [],
+      "metrics": {
+        "PCA": {
+          "Accuracy": 0.8041825095057035,
+          "Macro F1": 0.6092355739264226,
+          "Weighted F1": 0.791764585304196
+        },
+        "SimCLR": {
+          "Accuracy": 0.7452471482889734,
+          "Macro F1": 0.6821935058023505,
+          "Weighted F1": 0.7310050764790711
+        },
+        "VICReg": {
+          "Accuracy": 0.3403041825095057,
+          "Macro F1": 0.23321969967397255,
+          "Weighted F1": 0.19224853669489717
+        }
+      }
+    },
+    {
+      "batch": "Drop-seq",
+      "total_query_cells": 6584,
+      "evaluable_query_cells": 6584,
+      "excluded_query_cells": 0,
+      "n_query_cell_types": 9,
+      "n_ref_cell_types": 9,
+      "missing_in_ref_cell_types": [],
+      "metrics": {
+        "PCA": {
+          "Accuracy": 0.8055893074119077,
+          "Macro F1": 0.7177101321080859,
+          "Weighted F1": 0.7925369573798489
+        },
+        "SimCLR": {
+          "Accuracy": 0.7434690157958688,
+          "Macro F1": 0.6406210392946181,
+          "Weighted F1": 0.7073739609424123
+        },
+        "VICReg": {
+          "Accuracy": 0.8133353584447145,
+          "Macro F1": 0.5097547415297808,
+          "Weighted F1": 0.7838781992979684
+        }
+      }
+    },
+    {
+      "batch": "Seq-Well",
+      "total_query_cells": 3727,
+      "evaluable_query_cells": 3727,
+      "excluded_query_cells": 0,
+      "n_query_cell_types": 7,
+      "n_ref_cell_types": 9,
+      "missing_in_ref_cell_types": [],
+      "metrics": {
+        "PCA": {
+          "Accuracy": 0.5162328950898847,
+          "Macro F1": 0.47824984542603866,
+          "Weighted F1": 0.5389907716709282
+        },
+        "SimCLR": {
+          "Accuracy": 0.7982291387174671,
+          "Macro F1": 0.606177987872242,
+          "Weighted F1": 0.8156448188790175
+        },
+        "VICReg": {
+          "Accuracy": 0.8247920579554602,
+          "Macro F1": 0.5425191514370578,
+          "Weighted F1": 0.8063377295972768
+        }
+      }
+    },
+    {
+      "batch": "inDrops",
+      "total_query_cells": 6584,
+      "evaluable_query_cells": 6584,
+      "excluded_query_cells": 0,
+      "n_query_cell_types": 9,
+      "n_ref_cell_types": 9,
+      "missing_in_ref_cell_types": [],
+      "metrics": {
+        "PCA": {
+          "Accuracy": 0.6060145808019441,
+          "Macro F1": 0.6559825685256797,
+          "Weighted F1": 0.6072751982809995
+        },
+        "SimCLR": {
+          "Accuracy": 0.8330801944106926,
+          "Macro F1": 0.7159742639383205,
+          "Weighted F1": 0.8184719624056559
+        },
+        "VICReg": {
+          "Accuracy": 0.8078675577156743,
+          "Macro F1": 0.5167523409031599,
+          "Weighted F1": 0.7693091170162686
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "PCA": {
+      "Accuracy": {
+        "mean": 0.7767987375001251,
+        "std": 0.13915838192648297
+      },
+      "Macro F1": {
+        "mean": 0.7293305162201837,
+        "std": 0.14251251628174622
+      },
+      "Weighted F1": {
+        "mean": 0.7742863864807319,
+        "std": 0.13077567870843965
+      }
+    },
+    "SimCLR": {
+      "Accuracy": {
+        "mean": 0.8496488148280955,
+        "std": 0.08012610749275746
+      },
+      "Macro F1": {
+        "mean": 0.7785675406092005,
+        "std": 0.13564418814669568
+      },
+      "Weighted F1": {
+        "mean": 0.8436948062047676,
+        "std": 0.08956697440752663
+      }
+    },
+    "VICReg": {
+      "Accuracy": {
+        "mean": 0.7691090868698981,
+        "std": 0.18462401825635452
+      },
+      "Macro F1": {
+        "mean": 0.6153624778949632,
+        "std": 0.2122787562219319
+      },
+      "Weighted F1": {
+        "mean": 0.7320079277294913,
+        "std": 0.22966439216842388
+      }
+    }
+  }
+}
